@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Title: %3 Pages: 1 -->
+<svg width="1456pt" height="446pt"
+ viewBox="0.00 0.00 1456.00 446.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 442)">
+<title>%3</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-442 1452,-442 1452,4 -4,4"/>
+<!-- M1 -->
+<g id="node1" class="node">
+<title>M1</title>
+<polygon fill="#ffffff" stroke="black" points="447.5,-404 4.5,-404 4.5,-197 447.5,-197 447.5,-404"/>
+<polygon fill="none" stroke="black" points="5,-380.5 5,-403.5 448,-403.5 448,-380.5 5,-380.5"/>
+<text text-anchor="start" x="216.5" y="-388.3" font-family="arial" font-size="14.00">M1</text>
+<polygon fill="none" stroke="black" points="5,-357.5 5,-380.5 258,-380.5 258,-357.5 5,-357.5"/>
+<text text-anchor="start" x="9" y="-365.3" font-family="arial" font-size="14.00">Portescap 26M048B2U (or 35M048B2U)</text>
+<polygon fill="none" stroke="black" points="258,-357.5 258,-380.5 409,-380.5 409,-357.5 258,-357.5"/>
+<text text-anchor="start" x="262" y="-365.3" font-family="arial" font-size="14.00">unipolar, six flying leads</text>
+<polygon fill="none" stroke="black" points="409,-357.5 409,-380.5 448,-380.5 448,-357.5 409,-357.5"/>
+<text text-anchor="start" x="413" y="-365.3" font-family="arial" font-size="14.00">6&#45;pin</text>
+<polygon fill="none" stroke="black" points="5,-334.5 5,-357.5 259,-357.5 259,-334.5 5,-334.5"/>
+<text text-anchor="start" x="125" y="-342.3" font-family="arial" font-size="14.00">A&#45;</text>
+<polygon fill="none" stroke="black" points="259,-334.5 259,-357.5 448,-357.5 448,-334.5 259,-334.5"/>
+<text text-anchor="start" x="349.5" y="-342.3" font-family="arial" font-size="14.00">1</text>
+<polygon fill="none" stroke="black" points="5,-311.5 5,-334.5 259,-334.5 259,-311.5 5,-311.5"/>
+<text text-anchor="start" x="123" y="-319.3" font-family="arial" font-size="14.00">A+</text>
+<polygon fill="none" stroke="black" points="259,-311.5 259,-334.5 448,-334.5 448,-311.5 259,-311.5"/>
+<text text-anchor="start" x="349.5" y="-319.3" font-family="arial" font-size="14.00">2</text>
+<polygon fill="none" stroke="black" points="5,-288.5 5,-311.5 259,-311.5 259,-288.5 5,-288.5"/>
+<text text-anchor="start" x="123" y="-296.3" font-family="arial" font-size="14.00">B+</text>
+<polygon fill="none" stroke="black" points="259,-288.5 259,-311.5 448,-311.5 448,-288.5 259,-288.5"/>
+<text text-anchor="start" x="349.5" y="-296.3" font-family="arial" font-size="14.00">3</text>
+<polygon fill="none" stroke="black" points="5,-265.5 5,-288.5 259,-288.5 259,-265.5 5,-265.5"/>
+<text text-anchor="start" x="125" y="-273.3" font-family="arial" font-size="14.00">B&#45;</text>
+<polygon fill="none" stroke="black" points="259,-265.5 259,-288.5 448,-288.5 448,-265.5 259,-265.5"/>
+<text text-anchor="start" x="349.5" y="-273.3" font-family="arial" font-size="14.00">4</text>
+<polygon fill="none" stroke="black" points="5,-242.5 5,-265.5 259,-265.5 259,-242.5 5,-242.5"/>
+<text text-anchor="start" x="95.5" y="-250.3" font-family="arial" font-size="14.00">A centre tap</text>
+<polygon fill="none" stroke="black" points="259,-242.5 259,-265.5 448,-265.5 448,-242.5 259,-242.5"/>
+<text text-anchor="start" x="349.5" y="-250.3" font-family="arial" font-size="14.00">5</text>
+<polygon fill="none" stroke="black" points="5,-219.5 5,-242.5 259,-242.5 259,-219.5 5,-219.5"/>
+<text text-anchor="start" x="95.5" y="-227.3" font-family="arial" font-size="14.00">B centre tap</text>
+<polygon fill="none" stroke="black" points="259,-219.5 259,-242.5 448,-242.5 448,-219.5 259,-219.5"/>
+<text text-anchor="start" x="349.5" y="-227.3" font-family="arial" font-size="14.00">6</text>
+<polygon fill="none" stroke="black" points="5,-196.5 5,-219.5 448,-219.5 448,-196.5 5,-196.5"/>
+<text text-anchor="start" x="100" y="-204.3" font-family="arial" font-size="14.00">26M 110 ohm/phase, 35M 72 ohm/phase.</text>
+</g>
+<!-- W1 -->
+<g id="node4" class="node">
+<title>W1</title>
+<polygon fill="#ffffff" stroke="black" stroke-dasharray="5,2" points="995,-438 596,-438 596,-181 995,-181 995,-438"/>
+<polygon fill="none" stroke="black" points="596.5,-414.5 596.5,-437.5 995.5,-437.5 995.5,-414.5 596.5,-414.5"/>
+<text text-anchor="start" x="785" y="-422.3" font-family="arial" font-size="14.00">W1</text>
+<polygon fill="none" stroke="black" points="596.5,-391.5 596.5,-414.5 995.5,-414.5 995.5,-391.5 596.5,-391.5"/>
+<text text-anchor="start" x="788.5" y="-399.3" font-family="arial" font-size="14.00">6x</text>
+<text text-anchor="start" x="671.5" y="-378.3" font-family="arial" font-size="14.00"> </text>
+<text text-anchor="start" x="649" y="-359.3" font-family="arial" font-size="14.00">M1:1:A&#45;</text>
+<text text-anchor="start" x="773" y="-359.3" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;OG &#160;&#160;&#160;</text>
+<text text-anchor="start" x="901" y="-359.3" font-family="arial" font-size="14.00">X1:1:A&#45;</text>
+<polygon fill="#000000" stroke="transparent" points="596.5,-351.5 596.5,-353.5 995.5,-353.5 995.5,-351.5 596.5,-351.5"/>
+<polygon fill="#ff8000" stroke="transparent" points="596.5,-349.5 596.5,-351.5 995.5,-351.5 995.5,-349.5 596.5,-349.5"/>
+<polygon fill="#000000" stroke="transparent" points="596.5,-347.5 596.5,-349.5 995.5,-349.5 995.5,-347.5 596.5,-347.5"/>
+<text text-anchor="start" x="647.5" y="-334.3" font-family="arial" font-size="14.00">M1:2:A+</text>
+<text text-anchor="start" x="775.5" y="-334.3" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;YE &#160;&#160;&#160;</text>
+<text text-anchor="start" x="899.5" y="-334.3" font-family="arial" font-size="14.00">X1:2:A+</text>
+<polygon fill="#000000" stroke="transparent" points="596.5,-326.5 596.5,-328.5 995.5,-328.5 995.5,-326.5 596.5,-326.5"/>
+<polygon fill="#ffff00" stroke="transparent" points="596.5,-324.5 596.5,-326.5 995.5,-326.5 995.5,-324.5 596.5,-324.5"/>
+<polygon fill="#000000" stroke="transparent" points="596.5,-322.5 596.5,-324.5 995.5,-324.5 995.5,-322.5 596.5,-322.5"/>
+<text text-anchor="start" x="647.5" y="-309.3" font-family="arial" font-size="14.00">M1:3:B+</text>
+<text text-anchor="start" x="775" y="-309.3" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;BN &#160;&#160;&#160;</text>
+<text text-anchor="start" x="899.5" y="-309.3" font-family="arial" font-size="14.00">X1:3:B+</text>
+<polygon fill="#000000" stroke="transparent" points="596.5,-301.5 596.5,-303.5 995.5,-303.5 995.5,-301.5 596.5,-301.5"/>
+<polygon fill="#895956" stroke="transparent" points="596.5,-299.5 596.5,-301.5 995.5,-301.5 995.5,-299.5 596.5,-299.5"/>
+<polygon fill="#000000" stroke="transparent" points="596.5,-297.5 596.5,-299.5 995.5,-299.5 995.5,-297.5 596.5,-297.5"/>
+<text text-anchor="start" x="649" y="-284.3" font-family="arial" font-size="14.00">M1:4:B&#45;</text>
+<text text-anchor="start" x="775.5" y="-284.3" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;BK &#160;&#160;&#160;</text>
+<text text-anchor="start" x="901" y="-284.3" font-family="arial" font-size="14.00">X1:4:B&#45;</text>
+<polygon fill="#000000" stroke="transparent" points="596.5,-276.5 596.5,-278.5 995.5,-278.5 995.5,-276.5 596.5,-276.5"/>
+<polygon fill="#000000" stroke="transparent" points="596.5,-274.5 596.5,-276.5 995.5,-276.5 995.5,-274.5 596.5,-274.5"/>
+<polygon fill="#000000" stroke="transparent" points="596.5,-272.5 596.5,-274.5 995.5,-274.5 995.5,-272.5 596.5,-272.5"/>
+<text text-anchor="start" x="620" y="-259.3" font-family="arial" font-size="14.00">M1:5:A centre tap</text>
+<text text-anchor="start" x="774.5" y="-259.3" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;RD &#160;&#160;&#160;</text>
+<text text-anchor="start" x="875" y="-259.3" font-family="arial" font-size="14.00">X1:5:COMMON</text>
+<polygon fill="#000000" stroke="transparent" points="596.5,-251.5 596.5,-253.5 995.5,-253.5 995.5,-251.5 596.5,-251.5"/>
+<polygon fill="#ff0000" stroke="transparent" points="596.5,-249.5 596.5,-251.5 995.5,-251.5 995.5,-249.5 596.5,-249.5"/>
+<polygon fill="#000000" stroke="transparent" points="596.5,-247.5 596.5,-249.5 995.5,-249.5 995.5,-247.5 596.5,-247.5"/>
+<text text-anchor="start" x="619.5" y="-234.3" font-family="arial" font-size="14.00">M1:6:B centre tap</text>
+<text text-anchor="start" x="774" y="-234.3" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;GN &#160;&#160;&#160;</text>
+<text text-anchor="start" x="875" y="-234.3" font-family="arial" font-size="14.00">X1:5:COMMON</text>
+<polygon fill="#000000" stroke="transparent" points="596.5,-226.5 596.5,-228.5 995.5,-228.5 995.5,-226.5 596.5,-226.5"/>
+<polygon fill="#00ff00" stroke="transparent" points="596.5,-224.5 596.5,-226.5 995.5,-226.5 995.5,-224.5 596.5,-224.5"/>
+<polygon fill="#000000" stroke="transparent" points="596.5,-222.5 596.5,-224.5 995.5,-224.5 995.5,-222.5 596.5,-222.5"/>
+<text text-anchor="start" x="671.5" y="-209.3" font-family="arial" font-size="14.00"> </text>
+<polygon fill="none" stroke="black" points="596.5,-180.5 596.5,-203.5 995.5,-203.5 995.5,-180.5 596.5,-180.5"/>
+<text text-anchor="start" x="600.5" y="-188.3" font-family="arial" font-size="14.00">Motor leads. RD and GN, the centre taps, both land on Fischer 5.</text>
+</g>
+<!-- M1&#45;&#45;W1 -->
+<g id="edge1" class="edge">
+<title>M1:e&#45;&#45;W1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-344.5C514.83,-344.56 531.12,-348.56 596,-348.5"/>
+<path fill="none" stroke="#ff8000" stroke-width="2" d="M449,-346.5C514.36,-346.5 530.64,-350.5 596,-350.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-348.5C513.88,-348.44 530.17,-352.44 596,-352.5"/>
+</g>
+<!-- M1&#45;&#45;W1 -->
+<g id="edge3" class="edge">
+<title>M1:e&#45;&#45;W1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-321.5C514.58,-321.51 530.9,-323.51 596,-323.5"/>
+<path fill="none" stroke="#ffff00" stroke-width="2" d="M449,-323.5C514.34,-323.5 530.66,-325.5 596,-325.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-325.5C514.1,-325.49 530.42,-327.49 596,-327.5"/>
+</g>
+<!-- M1&#45;&#45;W1 -->
+<g id="edge5" class="edge">
+<title>M1:e&#45;&#45;W1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-297.5C514.46,-297.5 530.79,-298.5 596,-298.5"/>
+<path fill="none" stroke="#895956" stroke-width="2" d="M449,-299.5C514.33,-299.5 530.67,-300.5 596,-300.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-301.5C514.21,-301.5 530.54,-302.5 596,-302.5"/>
+</g>
+<!-- M1&#45;&#45;W1 -->
+<g id="edge7" class="edge">
+<title>M1:e&#45;&#45;W1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-274.5C514.21,-274.5 530.54,-273.5 596,-273.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-276.5C514.33,-276.5 530.67,-275.5 596,-275.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-278.5C514.46,-278.5 530.79,-277.5 596,-277.5"/>
+</g>
+<!-- M1&#45;&#45;W1 -->
+<g id="edge9" class="edge">
+<title>M1:e&#45;&#45;W1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-251.5C513.99,-251.53 530.29,-248.53 596,-248.5"/>
+<path fill="none" stroke="#ff0000" stroke-width="2" d="M449,-253.5C514.35,-253.5 530.65,-250.5 596,-250.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-255.5C514.71,-255.47 531.01,-252.47 596,-252.5"/>
+</g>
+<!-- M1&#45;&#45;W1 -->
+<g id="edge11" class="edge">
+<title>M1:e&#45;&#45;W1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-228.5C513.78,-228.59 530.04,-223.59 596,-223.5"/>
+<path fill="none" stroke="#00ff00" stroke-width="2" d="M449,-230.5C514.37,-230.5 530.63,-225.5 596,-225.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M449,-232.5C514.96,-232.41 531.22,-227.41 596,-227.5"/>
+</g>
+<!-- X1 -->
+<g id="node2" class="node">
+<title>X1</title>
+<polygon fill="#ffffff" stroke="black" points="1448,-401.5 1139,-401.5 1139,-171.5 1448,-171.5 1448,-401.5"/>
+<polygon fill="none" stroke="black" points="1139.5,-378.5 1139.5,-401.5 1448.5,-401.5 1448.5,-378.5 1139.5,-378.5"/>
+<text text-anchor="start" x="1285.5" y="-386.3" font-family="arial" font-size="14.00">X1</text>
+<polygon fill="none" stroke="black" points="1139.5,-355.5 1139.5,-378.5 1338.5,-378.5 1338.5,-355.5 1139.5,-355.5"/>
+<text text-anchor="start" x="1143.5" y="-363.3" font-family="arial" font-size="14.00">Fischer 7&#45;pin, on motor housing</text>
+<polygon fill="none" stroke="black" points="1338.5,-355.5 1338.5,-378.5 1409.5,-378.5 1409.5,-355.5 1338.5,-355.5"/>
+<text text-anchor="start" x="1342.5" y="-363.3" font-family="arial" font-size="14.00">receptacle</text>
+<polygon fill="none" stroke="black" points="1409.5,-355.5 1409.5,-378.5 1448.5,-378.5 1448.5,-355.5 1409.5,-355.5"/>
+<text text-anchor="start" x="1413.5" y="-363.3" font-family="arial" font-size="14.00">7&#45;pin</text>
+<polygon fill="none" stroke="black" points="1139.5,-332.5 1139.5,-355.5 1264.5,-355.5 1264.5,-332.5 1139.5,-332.5"/>
+<text text-anchor="start" x="1198" y="-340.3" font-family="arial" font-size="14.00">1</text>
+<polygon fill="none" stroke="black" points="1264.5,-332.5 1264.5,-355.5 1448.5,-355.5 1448.5,-332.5 1264.5,-332.5"/>
+<text text-anchor="start" x="1349.5" y="-340.3" font-family="arial" font-size="14.00">A&#45;</text>
+<polygon fill="none" stroke="black" points="1139.5,-309.5 1139.5,-332.5 1264.5,-332.5 1264.5,-309.5 1139.5,-309.5"/>
+<text text-anchor="start" x="1198" y="-317.3" font-family="arial" font-size="14.00">2</text>
+<polygon fill="none" stroke="black" points="1264.5,-309.5 1264.5,-332.5 1448.5,-332.5 1448.5,-309.5 1264.5,-309.5"/>
+<text text-anchor="start" x="1347.5" y="-317.3" font-family="arial" font-size="14.00">A+</text>
+<polygon fill="none" stroke="black" points="1139.5,-286.5 1139.5,-309.5 1264.5,-309.5 1264.5,-286.5 1139.5,-286.5"/>
+<text text-anchor="start" x="1198" y="-294.3" font-family="arial" font-size="14.00">3</text>
+<polygon fill="none" stroke="black" points="1264.5,-286.5 1264.5,-309.5 1448.5,-309.5 1448.5,-286.5 1264.5,-286.5"/>
+<text text-anchor="start" x="1347.5" y="-294.3" font-family="arial" font-size="14.00">B+</text>
+<polygon fill="none" stroke="black" points="1139.5,-263.5 1139.5,-286.5 1264.5,-286.5 1264.5,-263.5 1139.5,-263.5"/>
+<text text-anchor="start" x="1198" y="-271.3" font-family="arial" font-size="14.00">4</text>
+<polygon fill="none" stroke="black" points="1264.5,-263.5 1264.5,-286.5 1448.5,-286.5 1448.5,-263.5 1264.5,-263.5"/>
+<text text-anchor="start" x="1349.5" y="-271.3" font-family="arial" font-size="14.00">B&#45;</text>
+<polygon fill="none" stroke="black" points="1139.5,-240.5 1139.5,-263.5 1264.5,-263.5 1264.5,-240.5 1139.5,-240.5"/>
+<text text-anchor="start" x="1198" y="-248.3" font-family="arial" font-size="14.00">5</text>
+<polygon fill="none" stroke="black" points="1264.5,-240.5 1264.5,-263.5 1448.5,-263.5 1448.5,-240.5 1264.5,-240.5"/>
+<text text-anchor="start" x="1323" y="-248.3" font-family="arial" font-size="14.00">COMMON</text>
+<polygon fill="none" stroke="black" points="1139.5,-217.5 1139.5,-240.5 1264.5,-240.5 1264.5,-217.5 1139.5,-217.5"/>
+<text text-anchor="start" x="1198" y="-225.3" font-family="arial" font-size="14.00">6</text>
+<polygon fill="none" stroke="black" points="1264.5,-217.5 1264.5,-240.5 1448.5,-240.5 1448.5,-217.5 1264.5,-217.5"/>
+<text text-anchor="start" x="1345" y="-225.3" font-family="arial" font-size="14.00">SW</text>
+<polygon fill="none" stroke="black" points="1139.5,-194.5 1139.5,-217.5 1264.5,-217.5 1264.5,-194.5 1139.5,-194.5"/>
+<text text-anchor="start" x="1198" y="-202.3" font-family="arial" font-size="14.00">7</text>
+<polygon fill="none" stroke="black" points="1264.5,-194.5 1264.5,-217.5 1448.5,-217.5 1448.5,-194.5 1264.5,-194.5"/>
+<text text-anchor="start" x="1345" y="-202.3" font-family="arial" font-size="14.00">SW</text>
+<polygon fill="none" stroke="black" points="1139.5,-171.5 1139.5,-194.5 1448.5,-194.5 1448.5,-171.5 1139.5,-171.5"/>
+<text text-anchor="start" x="1178" y="-179.3" font-family="arial" font-size="14.00">Face 1 centre, 2 at key, 3&#45;7 round ring.</text>
+</g>
+<!-- S1 -->
+<g id="node3" class="node">
+<title>S1</title>
+<polygon fill="#ffffff" stroke="black" points="452,-126.5 0,-126.5 0,-34.5 452,-34.5 452,-126.5"/>
+<polygon fill="none" stroke="black" points="0,-103.5 0,-126.5 452,-126.5 452,-103.5 0,-103.5"/>
+<text text-anchor="start" x="217.5" y="-111.3" font-family="arial" font-size="14.00">S1</text>
+<polygon fill="none" stroke="black" points="0,-80.5 0,-103.5 113,-103.5 113,-80.5 0,-80.5"/>
+<text text-anchor="start" x="4" y="-88.3" font-family="arial" font-size="14.00">Limit microswitch</text>
+<polygon fill="none" stroke="black" points="113,-80.5 113,-103.5 413,-103.5 413,-80.5 113,-80.5"/>
+<text text-anchor="start" x="117" y="-88.3" font-family="arial" font-size="14.00">NC dry contact, opens at the closed end of travel</text>
+<polygon fill="none" stroke="black" points="413,-80.5 413,-103.5 452,-103.5 452,-80.5 413,-80.5"/>
+<text text-anchor="start" x="417" y="-88.3" font-family="arial" font-size="14.00">2&#45;pin</text>
+<polygon fill="none" stroke="black" points="0,-57.5 0,-80.5 232,-80.5 232,-57.5 0,-57.5"/>
+<text text-anchor="start" x="111" y="-65.3" font-family="arial" font-size="14.00">C</text>
+<polygon fill="none" stroke="black" points="232,-57.5 232,-80.5 452,-80.5 452,-57.5 232,-57.5"/>
+<text text-anchor="start" x="338" y="-65.3" font-family="arial" font-size="14.00">1</text>
+<polygon fill="none" stroke="black" points="0,-34.5 0,-57.5 232,-57.5 232,-34.5 0,-34.5"/>
+<text text-anchor="start" x="106" y="-42.3" font-family="arial" font-size="14.00">NC</text>
+<polygon fill="none" stroke="black" points="232,-34.5 232,-57.5 452,-57.5 452,-34.5 232,-34.5"/>
+<text text-anchor="start" x="338" y="-42.3" font-family="arial" font-size="14.00">2</text>
+</g>
+<!-- W2 -->
+<g id="node5" class="node">
+<title>W2</title>
+<polygon fill="#ffffff" stroke="black" stroke-dasharray="5,2" points="921.5,-157 669.5,-157 669.5,0 921.5,0 921.5,-157"/>
+<polygon fill="none" stroke="black" points="669.5,-133.5 669.5,-156.5 921.5,-156.5 921.5,-133.5 669.5,-133.5"/>
+<text text-anchor="start" x="784.5" y="-141.3" font-family="arial" font-size="14.00">W2</text>
+<polygon fill="none" stroke="black" points="669.5,-110.5 669.5,-133.5 921.5,-133.5 921.5,-110.5 669.5,-110.5"/>
+<text text-anchor="start" x="788" y="-118.3" font-family="arial" font-size="14.00">2x</text>
+<text text-anchor="start" x="708.5" y="-97.3" font-family="arial" font-size="14.00"> </text>
+<text text-anchor="start" x="689.5" y="-78.3" font-family="arial" font-size="14.00">S1:1:C</text>
+<text text-anchor="start" x="767" y="-78.3" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;GN &#160;&#160;&#160;</text>
+<text text-anchor="start" x="852" y="-78.3" font-family="arial" font-size="14.00">X1:6:SW</text>
+<polygon fill="#000000" stroke="transparent" points="669.5,-70.5 669.5,-72.5 921.5,-72.5 921.5,-70.5 669.5,-70.5"/>
+<polygon fill="#00ff00" stroke="transparent" points="669.5,-68.5 669.5,-70.5 921.5,-70.5 921.5,-68.5 669.5,-68.5"/>
+<polygon fill="#000000" stroke="transparent" points="669.5,-66.5 669.5,-68.5 921.5,-68.5 921.5,-66.5 669.5,-66.5"/>
+<text text-anchor="start" x="684.5" y="-53.3" font-family="arial" font-size="14.00">S1:2:NC</text>
+<text text-anchor="start" x="766" y="-53.3" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;OG &#160;&#160;&#160;</text>
+<text text-anchor="start" x="852" y="-53.3" font-family="arial" font-size="14.00">X1:7:SW</text>
+<polygon fill="#000000" stroke="transparent" points="669.5,-45.5 669.5,-47.5 921.5,-47.5 921.5,-45.5 669.5,-45.5"/>
+<polygon fill="#ff8000" stroke="transparent" points="669.5,-43.5 669.5,-45.5 921.5,-45.5 921.5,-43.5 669.5,-43.5"/>
+<polygon fill="#000000" stroke="transparent" points="669.5,-41.5 669.5,-43.5 921.5,-43.5 921.5,-41.5 669.5,-41.5"/>
+<text text-anchor="start" x="708.5" y="-28.3" font-family="arial" font-size="14.00"> </text>
+<polygon fill="none" stroke="black" points="669.5,0.5 669.5,-22.5 921.5,-22.5 921.5,0.5 669.5,0.5"/>
+<text text-anchor="start" x="673.5" y="-7.3" font-family="arial" font-size="14.00">Switch leads, straight to Fischer 6 and 7.</text>
+</g>
+<!-- S1&#45;&#45;W2 -->
+<g id="edge13" class="edge">
+<title>S1:e&#45;&#45;W2:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M452,-66.5C548.31,-66.5 572.36,-67.5 668.5,-67.5"/>
+<path fill="none" stroke="#00ff00" stroke-width="2" d="M452,-68.5C548.22,-68.5 572.28,-69.5 668.5,-69.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M452,-70.5C548.14,-70.5 572.19,-71.5 668.5,-71.5"/>
+</g>
+<!-- S1&#45;&#45;W2 -->
+<g id="edge15" class="edge">
+<title>S1:e&#45;&#45;W2:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M452,-43.5C548.14,-43.5 572.19,-42.5 668.5,-42.5"/>
+<path fill="none" stroke="#ff8000" stroke-width="2" d="M452,-45.5C548.22,-45.5 572.28,-44.5 668.5,-44.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M452,-47.5C548.31,-47.5 572.36,-46.5 668.5,-46.5"/>
+</g>
+<!-- W1&#45;&#45;X1 -->
+<g id="edge2" class="edge">
+<title>W1:e&#45;&#45;X1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-348.5C1058.35,-348.63 1074.24,-342.63 1139,-342.5"/>
+<path fill="none" stroke="#ff8000" stroke-width="2" d="M995,-350.5C1059.06,-350.5 1074.94,-344.5 1139,-344.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-352.5C1059.76,-352.37 1075.65,-346.37 1139,-346.5"/>
+</g>
+<!-- W1&#45;&#45;X1 -->
+<g id="edge4" class="edge">
+<title>W1:e&#45;&#45;X1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-323.5C1058.54,-323.56 1074.49,-319.56 1139,-319.5"/>
+<path fill="none" stroke="#ffff00" stroke-width="2" d="M995,-325.5C1059.02,-325.5 1074.98,-321.5 1139,-321.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-327.5C1059.51,-327.44 1075.46,-323.44 1139,-323.5"/>
+</g>
+<!-- W1&#45;&#45;X1 -->
+<g id="edge6" class="edge">
+<title>W1:e&#45;&#45;X1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-298.5C1058.76,-298.52 1074.75,-296.52 1139,-296.5"/>
+<path fill="none" stroke="#895956" stroke-width="2" d="M995,-300.5C1059.01,-300.5 1074.99,-298.5 1139,-298.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-302.5C1059.25,-302.48 1075.24,-300.48 1139,-300.5"/>
+</g>
+<!-- W1&#45;&#45;X1 -->
+<g id="edge8" class="edge">
+<title>W1:e&#45;&#45;X1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-273.5C1058.88,-273.5 1074.87,-272.5 1139,-272.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-275.5C1059,-275.5 1075,-274.5 1139,-274.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-277.5C1059.13,-277.5 1075.12,-276.5 1139,-276.5"/>
+</g>
+<!-- W1&#45;&#45;X1 -->
+<g id="edge10" class="edge">
+<title>W1:e&#45;&#45;X1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-248.5C1059.13,-248.5 1075.12,-249.5 1139,-249.5"/>
+<path fill="none" stroke="#ff0000" stroke-width="2" d="M995,-250.5C1059,-250.5 1075,-251.5 1139,-251.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-252.5C1058.88,-252.5 1074.87,-253.5 1139,-253.5"/>
+</g>
+<!-- W1&#45;&#45;X1 -->
+<g id="edge12" class="edge">
+<title>W1:e&#45;&#45;X1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-223.5C1061.8,-224.56 1075.73,-250.56 1139,-249.5"/>
+<path fill="none" stroke="#00ff00" stroke-width="2" d="M995,-225.5C1060.03,-225.5 1073.97,-251.5 1139,-251.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M995,-227.5C1058.27,-226.44 1072.2,-252.44 1139,-253.5"/>
+</g>
+<!-- W2&#45;&#45;X1 -->
+<g id="edge14" class="edge">
+<title>W2:e&#45;&#45;X1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M922.5,-67.5C1043.86,-69.78 1021.6,-228.78 1139,-226.5"/>
+<path fill="none" stroke="#00ff00" stroke-width="2" d="M922.5,-69.5C1041.88,-69.5 1019.62,-228.5 1139,-228.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M922.5,-71.5C1039.9,-69.22 1017.64,-228.22 1139,-230.5"/>
+</g>
+<!-- W2&#45;&#45;X1 -->
+<g id="edge16" class="edge">
+<title>W2:e&#45;&#45;X1:w</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M922.5,-42.5C1044.39,-44.79 1021.07,-205.79 1139,-203.5"/>
+<path fill="none" stroke="#ff8000" stroke-width="2" d="M922.5,-44.5C1042.41,-44.5 1019.09,-205.5 1139,-205.5"/>
+<path fill="none" stroke="#000000" stroke-width="2" d="M922.5,-46.5C1040.43,-44.21 1017.11,-205.21 1139,-207.5"/>
+</g>
+</g>
+</svg>

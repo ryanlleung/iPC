@@ -1,0 +1,16 @@
+# NECTO / CMake build outputs and the clangd index: regenerated on every build.
+firmware/.cache/
+firmware/compile_commands.json
+# Build folders, one per NECTO build configuration (build-MM4,
+# "build-Default Configuration", ...). NECTO makes them again on every build.
+firmware/build-*/
+
+# Python bytecode.
+__pycache__/
+
+# Simulator test screenshots.
+simulator/tests/shots/
+tools/cfg-test/out/
+tools/ctrl-test/out/
+tools/baro-test/out/
+tools/modbus-test/out/
