@@ -82,6 +82,7 @@ The project folder holds `main.c`, the two configuration headers, `CMakeLists.tx
 | `lib/board/` | Display and touch ports for LVGL and the backlight level (`display_px.c` is the pixel loop); `tick.c`, a millisecond clock that runs past the 49.7 day tick wrap; `extflash.c`, the SST26 serial flash driver; `rtclock.c` and `sysinfo.c`, the clock, the version and the reset cause; `fixed.c`, fixed-point text and parsing (lv_snprintf has no float) |
 | `lib/net/` | `link.c`, `ethlink.c`, `eth_hw.c`: text port and Modbus over TCP, clients dropped when the cable is pulled. `textport.c`: the text port's reply rules and `*IDN?`, `TIME?`, `TIME SET` and `EVENT?`. `modbus.c`: the Modbus TCP protocol (FC1, FC3, FC5, FC16). `netaddr.c`: IP address text and checks |
 | `lib/store/store.c` | A settings record in serial flash, two sectors in turn, CRC32, read back before it counts |
+| `lib/hours/hours.c` | The run time over the controller's life (powered time, OFF included), saved every 10 min and when OFF is reached after Shut down; a power cut loses at most 10 min |
 | `lib/events/events.c` | The event log (100 kept) |
 | `lib/trend/trend.c` | Trend rings in RAM: 600 one-second samples, 360 ten-second means and 480 one-minute means, on fixed one-second slots |
 | `lib/uikit/` | `uikit.c`: fonts, colours, buttons and cards. `ui_popup.c`: keypad, pick lists, questions and the text page. `ui_font_*.c`: the fonts |
@@ -127,6 +128,7 @@ Serial flash (survives reflashing; neither the application nor mikroBootloader e
 
 | Address | Holds |
 | --- | --- |
+| 0x7EA000 and 0x7EB000 | Run time, a log of 16-byte entries (whole minutes, CRC32) over two 4 KB sectors; written every 10 min and when OFF is reached after Shut down, read back before it counts |
 | 0x7EC000 to 0x7FBFFF | Saved valve position, a log of 16-byte entries over sixteen 4 KB sectors |
 | 0x7FD000 and 0x7FE000 | Settings record, written to the two sectors in turn with a CRC32 and read back before it counts. A record in one of the two older layouts loads, with any setting it lacks at its factory value. A record in any other layout is not read: the controller starts on the factory settings and says so in Events |
 

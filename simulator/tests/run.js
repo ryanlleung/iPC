@@ -1642,5 +1642,42 @@ let parkedFlash;
     dim1 === 51 && stopOk && dim2 === 51 && net === 255 && dim3 === 51 && q === 255 && asked,
     [dim1, stopOk, dim2, net, dim3, q, asked, stopEv.trim()].join());
 }
+{ // Run time: a log in the serial flash at 0x7EA000, saved every 10 min and at Shut down; System shows whole hours.
+  const crc32 = b => { let c = ~0; for (const x of b) { c ^= x; for (let k = 0; k < 8; k++) c = (c >>> 1) ^ (0xEDB88320 & -(c & 1)); } return ~c >>> 0; };
+  const seeded = min => {                    // a blank flash with one entry: seq 1, min minutes
+    const f = new Uint8Array(8 * 1024 * 1024).fill(0xff), e = Buffer.alloc(16), a = 0x7EA000;
+    e.writeUInt32LE(1, 0); e.writeUInt32LE(min, 4); e.writeUInt32LE(0x534E5552, 8); e.writeUInt32LE(crc32(e.subarray(0, 12)), 12);
+    f.set(e, a); return f;
+  };
+  const hours = s => s.cmd('HOURS?').trim();
+  const str = (s, p) => { const m = new Uint8Array(s.x.memory.buffer); let e = p; while (m[e]) e++; return Buffer.from(m.subarray(p, e)).toString(); };
+  const dump = s => { s.x.sim_textfit_all(1); const d = str(s, s.x.sim_textfit()); s.x.sim_textfit_all(0); return d; };
+  const fresh = load(); fresh.boot(); fresh.run(2000);
+  const zero = hours(fresh);
+  fresh.run(10 * 60000 + 1000); const ten = hours(fresh);
+  const kept = load(); kept.boot(fresh.flash()); kept.run(2000);
+  check('run time: 0.0 h on a new board, saved after 10 min and kept over a power-up',
+    zero === 'HOURS 0.0 h' && ten === 'HOURS 0.1 h' && hours(kept) === 'HOURS 0.1 h', [zero, ten, hours(kept)].join());
+  const s = load(); s.boot(seeded(336 * 60)); s.set(5, 40000); s.run(2000);
+  const at336 = hours(s);
+  s.tap(415, 184); s.tap(84, 184); s.run(500); const sys = dump(s); shot(s, 'system-run-time');
+  check('run time: 336 h on System, with the firmware version beside it',
+    at336 === 'HOURS 336.0 h' && /"Run time, h" \|/.test(sys) && /"336" \| text \d+x\d+, box 85x/.test(sys) &&
+    new RegExp('"' + firmwareVersion.replace(/\./g, '\\.') + '" \\| text \\d+x\\d+, box 85x').test(sys), [at336, sys.split('\n').filter(l => /Run|336|Firmware/.test(l)).join(' / ')].join());
+  s.tap(22, 20);
+  s.run(7 * 60000);                          // 7 min: no timed save yet
+  const cut = load(); cut.boot(s.flash()); cut.run(2000);
+  s.tap(24, 20); s.tap(318, 165, 3000); s.run(120000);   // the power icon, Shut down, OFF
+  const off = s.cmd('MODE?').trim();
+  const after = load(); after.boot(s.flash()); after.run(2000);
+  check('run time: a power cut loses the minutes since the last save; Shut down saves them',
+    hours(cut) === 'HOURS 336.0 h' && off === 'MODE OFF' && hours(after) === 'HOURS 336.1 h', [hours(cut), off, hours(after)].join());
+  const big = load(); big.boot(seeded(71582788 * 60 >>> 0)); big.run(2000);
+  big.tap(415, 184); big.tap(84, 184); big.run(500);
+  const fit = (dump(big).match(/"(\d+)" \| text (\d+)x\d+, box 85x/) || []);
+  check('run time: the largest count fits the System card', fit[1] && +fit[2] <= 85, fit.join(' '));
+  const d = load(); d.boot(); d.set(5, 40000); d.run(2000); d.tap(415, 184); d.tap(240, 184); d.run(500);
+  check('Diagnostics: the Sensor row reads Uncalibrated', /"Uncalibrated, mb" \|/.test(dump(d)), '');
+}
 console.log(failed ? failed + ' failed' : 'all passed');
 process.exit(failed ? 1 : 0);

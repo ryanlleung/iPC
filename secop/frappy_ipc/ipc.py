@@ -13,7 +13,7 @@ connection (names as in cfg/ipc_cfg.py):
     system         the whole controller: _mode, _alarm_text, reset (faults
                    and the warning that waits for OK), _turn_on, _time (the
                    board clock), _sync_time, _events, _last_event,
-                   _firmware, _serial
+                   _firmware, _serial, _run_time
     pid            the PID table: _zone (in use), _kp1 _ti1 _kd1 to _kp4
                    _ti4 _kd4, _zone2_from _zone3_from _zone4_from, _hysteresis
 
@@ -26,7 +26,7 @@ Every command gets one reply line: a
 query its words and value (PRESSURE? -> PRESSURE 4.625 mbar), a set command
 nothing unless refused (ERR <code> <text>), so each set line here ends with
 a query. Each reading is its own query (PRESSURE?, SETPOINT?, MODE?, VALVE?,
-VALVE MOVING?, VALVE SAVED?, BAROMETER?, ALARM?, TIME?, PIDS?, TABLE?), and each poll chains
+VALVE MOVING?, VALVE SAVED?, BAROMETER?, ALARM?, TIME?, HOURS?, PIDS?, TABLE?), and each poll chains
 its queries on one line with ';'. EVENT? is the one reply of several lines
 (a count, then the events) and goes on a line of its own. Nothing here homes the valve, calibrates,
 drives the motor or shuts the controller down, and the PID table is the
@@ -81,7 +81,7 @@ class IpcIO(StringIO):
             value = part[len(words) + 1:]
             if value == 'NONE':
                 value = None
-            elif value.endswith((' mbar', ' %')):
+            elif value.endswith((' mbar', ' %', ' h')):
                 value = value.rsplit(' ', 1)[0]
             values.append(value)
         return values
@@ -347,7 +347,7 @@ def stamp(age=0.0):
 
 class System(HasIO, Module):
     """The whole controller: its mode, its faults and warnings, turning it
-    on, its clock, its event log and its identity.
+    on, its clock, its event log, its identity and its run time.
 
     mode is the controller mode as the board gives it, and alarm_text the
     active faults and warnings; they read the same whichever of pressure
@@ -374,6 +374,9 @@ class System(HasIO, Module):
                            StringType(), default='')
     firmware = Parameter('firmware version', StringType(), default='')
     serial = Parameter('chip id of the board', StringType(), default='')
+    run_time = Parameter('time the controller has been powered over its life, in 0.1 h; '
+                         'saved on the board every 10 min and at Shut down',
+                         FloatRange(0, unit='h', fmtstr='%.1f'), default=0)
 
     _last = None       # (time, tag, text) of the event last_event shows
     _last_read = 0.0   # when last_event was last read
@@ -439,6 +442,9 @@ class System(HasIO, Module):
             raise CommunicationFailedError(f'unexpected reply to *IDN?: {idn}')
         self.serial = idn[2]
         return idn[3]
+
+    def read_run_time(self):
+        return float(self.io.get('HOURS?')[0])
 
     @nopoll
     def read_serial(self):

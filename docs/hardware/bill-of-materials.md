@@ -16,6 +16,17 @@ The parts of one iPC. The boards and their sockets are described in [`../firmwar
 
 Each Click is a standard mikroBUS board, and its logic jumper is set to 3.3 V.
 
+## Board assembly
+
+The headers and terminals soldered to the boards.
+
+| Item | Board | Fitted |
+| --- | --- | --- |
+| 1 | Mikromedia 4 for STM32 Capacitive (MIKROE-3618) | Two 1x26 male headers, 2.54 mm, on the back (the side without the display), pins towards the shield |
+| 2 | Mikromedia 4 Capacitive Shield (MIKROE-3631) | Two 1x26 female headers, which take the main board's male headers |
+| 3 | Adapter Click (MIKROE-1432) | Two 1x8 stacking headers, so the Pressure 21 Click plugs in on top. Screw terminals on CN2 for the limit switch wires, and no 2x5 header |
+| 5 | Stepper 3 Click (MIKROE-2035) | A 5-way 2.54 mm screw terminal on CN1 for the motor wires |
+
 ## Power and network
 
 | Item | Part | Part number | Qty | Function |
@@ -27,16 +38,24 @@ Each Click is a standard mikroBUS board, and its logic jumper is set to 3.3 V.
 
 | Item | Part | Part number | Qty | Function |
 | --- | --- | --- | --- | --- |
-| 10 | Plug-in cassette, 3U, 28 HP | Schroff side panels, with front, rear, top and bottom panels made to suit | 1 | Housing, for a 3U subrack in a 19-inch rack |
-| 11 | D-sub gender changer, 15-way, female to female | Phoenix Contact 1652664 | 1 | X1, valve motor and limit switch |
-| 12 | D-sub gender changer, 9-way, female to female | Phoenix Contact 1688722 | 1 | X2, transducer |
-| 13 | D-sub cable, 15-way, male to female, 1 m, female end cut off | Phoenix Contact 1656262 | 1 | W3, X1 to the Stepper 3 Click and the limit switch input |
-| 14 | D-sub cable, 9-way, male to female, 2 m, female end cut off | Phoenix Contact 1656246 | 1 | W4, X2 to the Boost 10 Click and the Power Monitor Click |
-| 15 | RJ45 panel coupler | HARTING har-port 09 45 452 1560 | 1 | X3, the PoE and network entry |
-| 16 | USB-C panel extension | SparkFun CAB-15455 | 1 | X4, front panel port for flashing |
-| 17 | Screen gasket, closed-cell silicone sponge, 1.5 mm | Cut to 106.8 x 67.1 mm with a 99.2 x 57.2 mm opening | 1 | Between the front panel and the screen glass |
-| 18 | Hook-up wire and ferrules | Any | 1 lot | Wiring inside the case |
-| 19 | PiMF cable, 2 x 2 cores | Any | 1 lot | W5, the 12 V wires 113 to 116 from the splitter to TB1 and the Stepper 3 Click CN2 |
+| 10 | Plug-in cassette side panel, 3U, 227 mm | nVent Schroff 34813-100 | 2 | Cassette sides |
+| 11 | Cover plate, 28 HP, 227 mm, perforated aluminium | nVent Schroff 34813-978 | 2 | Cassette top and bottom |
+| 12 | Front panel | Custom | 1 | Cassette front (screen, USB-C) |
+| 13 | Rear panel | Custom | 1 | Cassette rear (D-subs, RJ45) |
+| 14 | D-sub gender changer, 15-way, female to female | Phoenix Contact 1652664 | 1 | X1, valve motor and limit switch |
+| 15 | D-sub gender changer, 9-way, female to female | Phoenix Contact 1688722 | 1 | X2, transducer |
+| 16 | D-sub cable, 15-way, male to female, 1 m, female end cut off | Phoenix Contact 1656262 | 1 | W3, X1 to the Stepper 3 Click and the limit switch input |
+| 17 | D-sub cable, 9-way, male to female, 2 m, female end cut off | Phoenix Contact 1656246 | 1 | W4, X2 to the Boost 10 Click and the Power Monitor Click |
+| 18 | RJ45 panel coupler | HARTING har-port 09 45 452 1560 | 1 | X3, the PoE and network entry |
+| 19 | USB-C panel extension | SparkFun CAB-15455 | 1 | X4, front panel port for flashing |
+| 20 | Right angle USB-C adaptor, plug to socket | Adafruit 4432 | 1 | In the Mikromedia 4 USB-C port. The panel extension plugs into it |
+| 21 | Screen gasket, closed-cell silicone sponge, 1.5 mm | Any | 1 | Between the front panel and the screen glass. Cut to 106.8 x 67.1 mm with a 99.2 x 57.2 mm opening |
+| 22 | Standoff, M3, male to female, 6 mm | Any | 4 | Holds the Mikromedia 4 behind the front panel |
+| 23 | Hex nut, M3 | Any | 4 | On the standoff threads behind the Mikromedia 4 |
+| 24 | Countersunk screw, M3 x 6 | Any | 4 | Front panel into the standoffs |
+| 25 | Self-tapping screw, M3 x 10, button head | Any | 8 | Front and rear panels to the side panels, four each |
+| 26 | Hook-up wire and ferrules | Any | 1 lot | Wiring inside the case |
+| 27 | PiMF cable, 2 x 2 cores | Any | 1 lot | W5, the 12 V wires 113 to 116 from the splitter to TB1 and the Stepper 3 Click CN2 |
 
 The D-sub cables and gender changers listed are examples. Any equivalent part can be used.
 

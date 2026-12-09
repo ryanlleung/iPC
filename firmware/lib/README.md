@@ -7,11 +7,12 @@ The parts of the firmware that do not depend on what the controller controls. Th
 | `board/` | Display and touch ports for LVGL, the backlight level, NECTO's 1 ms timer interrupt (`1ms_Timer.h`, `1ms_timer/`), the 64-bit millisecond tick, the serial flash driver, the clock, the reset cause, restart and chip id, fixed-point text |
 | `net/` | Ethernet start-up, the text link, the text port's reply rules and common commands, the Modbus TCP server, IP address helpers |
 | `store/` | A settings record in the serial flash: two sectors in turn, CRC-32, read back before it counts |
+| `hours/` | The run time over the controller's life in the serial flash: whole minutes, saved every 10 minutes and as the controller turns off |
 | `events/` | The event log (100 kept) and the `EVENT?` reply |
 | `trend/` | Trend history: 10 minutes of 1 s samples, 1 hour of 10 s means and 8 hours of 1 min means |
 | `uikit/` | Fonts, colour roles with a light and a dark set, buttons, cards, number and date text, the keypad, questions, pick list and text page |
 
-Each header describes its functions. `board` stands alone and `trend` needs nothing else. `net` and `events` go together and need `board`; `store` and `uikit` need `board`. Beyond that a library uses only `lib_config.h` and the functions the controller supplies.
+Each header describes its functions. `board` stands alone and `trend` needs nothing else. `net` and `events` go together and need `board`; `store` and `uikit` need `board`; `hours` needs `board` and `events`. Beyond that a library uses only `lib_config.h` and the functions the controller supplies.
 
 ## Using them in a controller
 
@@ -31,6 +32,7 @@ Each header describes its functions. `board` stands alone and `trend` needs noth
 | `LIB_MODBUS` | net | 1 to run the Modbus TCP server, 0 to leave it out |
 | `LIB_MODBUS_PORT`, `LIB_MODBUS_CLIENTS`, `LIB_MODBUS_IDLE_MS` | net | The Modbus port, the number of clients, and the idle time after which a client is dropped |
 | `LIB_IDN`, `LIB_FW_VERSION` | net | `*IDN?` replies `<LIB_IDN>,<chip id>,<LIB_FW_VERSION>` |
+| `LIB_HOURS_ADDR` | hours | The first of the two 4 KB serial flash sectors that hold the run time |
 | `TREND_CH` | trend | Values in one trend sample |
 | `TREND_16` | trend | 1 to keep samples as 16-bit values (half the RAM) |
 | `TREND_LAST` | trend | A bit for each value that is not averaged (a setpoint) |
@@ -52,6 +54,8 @@ Functions the controller supplies:
 **net.** `link_task()` runs the network; `textport_task()` takes one command line and sends its reply. The library answers `*IDN?`, `TIME?`, `TIME SET` and `EVENT?`, and applies the reply rules (one line a query, nothing for a set command unless refused, `ERR <code> <text>`). Every other command is the controller's, written with `textport_reply()`, `textport_refuse()`, `textport_after()` and `textport_number()`.
 
 **store.** The record is the controller's own struct. It starts with a `store_head_t` and ends with a CRC-32. `store_scan()` finds the newest good record at start-up and `store_write()` saves the next one. An older layout loads if the controller lists it.
+
+**hours.** `hours_init()` once at start-up reads the saved total; `hours_task(off)` on every main-loop pass saves it every 10 minutes, and at once as `off` turns true (the controller off after its shut down). `hours_minutes()` is the total, whole minutes. A failed save is logged as an event and tried again a minute later.
 
 **events.** `events_add(tag, text...)` logs an event. `events_get()` reads the log for a screen.
 

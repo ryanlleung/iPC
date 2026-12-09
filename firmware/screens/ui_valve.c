@@ -571,7 +571,7 @@ static void diag_build(lv_obj_t *scr)
 {
     // Three row cards, Sensor, Motor and Board. Network shows whether a
     // client is connected on the text port or Modbus TCP.
-    static const char *const druck[3] = { "Supply, V", "Output, mV", "Pressure, mb" };
+    static const char *const druck[3] = { "Supply, V", "Output, mV", "Uncalibrated, mb" };
     static const char *const motor[3] = { "Position, steps", "Position, turns", "Limit switch" };
     static const char *const board[3] = { "Barometer, mb", "Temperature, \xC2\xB0" "C", "Network" };
     diag_row(scr, 48, "Sensor", druck, D_SUP);

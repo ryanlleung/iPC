@@ -26,7 +26,7 @@ The board takes one connection on port 8888 at a time, and a new one replaces th
 | `pressure` | Line pressure and its control | Reading the pressure, writing the setpoint, starting and ending AUTO |
 | `valve` | Needle valve position | Reading and moving the valve in MANUAL, answering the start-up question |
 | `room_pressure` | Room pressure from the Pressure 21 Click | Reading only. Leave the module out of the configuration if the Click is not fitted |
-| `system` | The whole controller | The mode, faults and warnings, reset, turning on, the clock, the event log, the firmware version |
+| `system` | The whole controller | The mode, faults and warnings, reset, turning on, the clock, the event log, the firmware version, the run time |
 | `pid` | The PID table | The gains of zones 1 to 4 and where the zones start |
 
 The modules follow the SECoP controller pattern: `pressure` controls `valve`. Writing either target takes control, as SECoP clients expect:
@@ -94,6 +94,7 @@ After `use_saved_position` or `set_position_as` the board is in MANUAL. Nothing 
 | `last_event` | R | The newest event in the log, in the same form |
 | `firmware` | R | Firmware version |
 | `serial` | R | Chip id of the board |
+| `run_time` | R | Time the controller has been powered over its life, h, in 0.1 h. The board saves it every 10 min and at Shut down |
 
 ### `pid`
 
@@ -110,7 +111,7 @@ Writing a value saves it on the board, as Save on the PID page.
 
 ### Names on the node
 
-`value`, `target`, `status`, `control_active`, `controlled_by`, `stop` and `reset` are SECoP predefined names. The node lists every other name in the tables with a leading underscore: `_saved_position`, `_use_saved_position`, `_set_position_as`, `_mode`, `_alarm_text`, `_turn_on`, `_time`, `_sync_time`, `_events`, `_last_event`, `_firmware`, `_serial`, and all of `pid` (`_zone`, `_kp1`, `_zone2_from`, `_hysteresis` and so on).
+`value`, `target`, `status`, `control_active`, `controlled_by`, `stop` and `reset` are SECoP predefined names. The node lists every other name in the tables with a leading underscore: `_saved_position`, `_use_saved_position`, `_set_position_as`, `_mode`, `_alarm_text`, `_turn_on`, `_time`, `_sync_time`, `_events`, `_last_event`, `_firmware`, `_serial`, `_run_time`, and all of `pid` (`_zone`, `_kp1`, `_zone2_from`, `_hysteresis` and so on).
 
 ### What the driver does not reach
 
@@ -150,7 +151,7 @@ Each poll sends its queries on one line.
 | Room pressure | 10 s | `BAROMETER?` |
 | Mode, faults and warnings | 1 s | `MODE?;ALARM?` |
 | Newest event | 5 s | `EVENT? 1` |
-| Clock, firmware version | 10 s | `TIME?`, then `*IDN?` |
+| Clock, firmware version, run time | 10 s | `TIME?`, then `*IDN?`, then `HOURS?` |
 | PID table | 10 s | `PIDS?;TABLE?` |
 
 The driver also sends `*IDN?` when it connects, and `SETPOINT`, `MODE AUTO`, `MODE MANUAL`, `VALVE SET`, `VALVE USE SAVED`, `VALVE SET AS`, `STOP`, `ALARM RESET`, `ALARM OK`, `TURN ON`, `TIME SET`, `EVENT? <n>`, `PIDS SET` and `TABLE SET`.
@@ -249,7 +250,7 @@ python secop/tests/run.py --sim
 
 The test starts a board and a Frappy server on local ports and checks, in order:
 
-- readings, the mode and the firmware version;
+- readings, the mode, the firmware version and the run time;
 - the setpoint starting AUTO, a valve move ending AUTO, stop, and `control_active` starting and ending AUTO;
 - the clock (`sync_time`) and the event log (`events`, `last_event`);
 - the PID table (read, each value written, the refused orders);

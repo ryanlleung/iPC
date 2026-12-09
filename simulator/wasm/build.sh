@@ -40,7 +40,7 @@ fi
 
 FW="clicks/limit.c \
     lib/board/tick.c lib/board/rtclock.c lib/board/sysinfo.c lib/board/fixed.c \
-    lib/net/link.c lib/net/netaddr.c lib/net/textport.c lib/store/store.c lib/events/events.c lib/trend/trend.c \
+    lib/net/link.c lib/net/netaddr.c lib/net/textport.c lib/store/store.c lib/hours/hours.c lib/events/events.c lib/trend/trend.c \
     lib/uikit/ui_font_12.c lib/uikit/ui_font_16.c lib/uikit/ui_font_26.c lib/uikit/ui_font_40.c \
     app/remote.c app/cal.c app/cfg.c app/valve.c app/ctrl.c app/valvepos.c app/trendlog.c app/sense.c \
     lib/uikit/uikit.c lib/uikit/ui_popup.c screens/ui.c screens/ui_home.c screens/ui_valve.c screens/ui_settings.c screens/ui_trend.c \

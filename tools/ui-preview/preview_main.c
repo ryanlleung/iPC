@@ -29,6 +29,7 @@
 #include "cfg.h"
 #include "extflash.h"
 #include "valvepos.h"
+#include "hours.h"
 #include <stdarg.h>
 #include <stddef.h>
 
@@ -220,6 +221,7 @@ void valvepos_decline(void) { vp_offer = false; }
 bool valvepos_offer_moving(int32_t *s) { *s = 400; return vp_offer && vp_moving; }
 bool valvepos_offer_auto(int32_t *sp) { (void)sp; return false; }
 bool valvepos_offer_unparked(void) { return false; }
+uint32_t hours_minutes(void) { return 336 * 60; }
 
 static uint32_t crc32(const void *data, size_t len)
 {

@@ -17,6 +17,7 @@
 #include "textport.h"
 #include "cfg.h"
 #include "events.h"
+#include "hours.h"
 
 static void net(const char *fmt, ...);   // a set taken, as a NET event (below)
 
@@ -166,6 +167,9 @@ bool textport_query(const char *c)
             textport_reply("BAROMETER %s mbar", fixed_fmt(v, sizeof v, fixed_round(s->baro_mmbar, 1), 2));
         else
             textport_reply("BAROMETER NONE");
+    } else if (strcmp(c, "HOURS?") == 0) {
+        // The run time over the controller's life, 0.1 h (hours.h).
+        textport_reply("HOURS %s h", fixed_fmt(v, sizeof v, (int64_t)(hours_minutes() / 6), 1));
     } else if (strcmp(c, "ALARM?") == 0) {
         alarm_query();
     } else if (strcmp(c, "PIDS?") == 0) {

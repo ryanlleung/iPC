@@ -45,10 +45,10 @@ Mod('room_pressure',
 
 Mod('system',
     'frappy_ipc.ipc.System',
-    'the whole controller: mode, faults and warnings, reset, turn on, clock, event log, firmware version',
+    'the whole controller: mode, faults and warnings, reset, turn on, clock, event log, firmware version, run time',
     io='ipc_io',
     pollinterval=1,    # the mode and the alarms (the newest event every 5 s)
-    slowinterval=10,   # the clock and the firmware version
+    slowinterval=10,   # the clock, the firmware version and the run time
 )
 
 Mod('pid',

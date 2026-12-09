@@ -132,6 +132,9 @@ def main_checks(kind):
         check(f'firmware reads {VERSION}, with a chip id', wait_until(
             lambda: get('system', 'firmware') == VERSION and len(get('system', 'serial')) == 24),
             (get('system', 'firmware'), get('system', 'serial')))
+        check('run time reads in hours', wait_until(
+            lambda: get('system', 'run_time') == 336.0 if kind == 'fake' else 0 <= get('system', 'run_time') < 1),
+            get('system', 'run_time'))
         moved = ('_mode', 'alarm_text', 'reset', 'turn_on')
         names = {m: set(client.modules[m]['parameters']) | set(client.modules[m]['commands'])
                  for m in ('pressure', 'valve', 'system')}
