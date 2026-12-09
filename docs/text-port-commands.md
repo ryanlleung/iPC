@@ -31,6 +31,7 @@ Connect to TCP port 8888 (for example PuTTY in Raw mode). One client at a time; 
 | `ALARM?` | `ALARM NONE`, or the active alarms joined by `\|`, faults first: `<tag>,<0\|1>,<text>`. For a fault, 1 when `ALARM RESET` clears it now; for a warning, 1 when `ALARM OK` clears it |
 | `EVENT? [<n>]` | `EVENT <n>`, then n lines `<age s>,<tag>,<text>`, newest first; default 1, at most 100 |
 | `TIME?` | `TIME 2026-10-27 11:05:00` or `TIME NONE` |
+| `HOURS?` | `HOURS 336.0 h`: the run time, the time the controller has been powered over its life, in 0.1 h. Saved every 10 min and at Shut down; nothing resets it |
 | `PIDS?` | `PIDS 2,0.06,0.60,0.00,0.12,0.80,0.00,0.60,1.00,0.00,0.20,0.25,0.00` (the factory gains): the zone in use (in AUTO the one the table has switched to, else the one AUTO would start with), then KP, TI, KD of zones 1 to 4 |
 | `TABLE?` | `TABLE 6.0,9.0,14.0,5` (the factory table): the PID table's B1, B2, B3 in mbar and H in % |
 | `*IDN?` | `MercShore,iPC,<chip id>,<version>` |

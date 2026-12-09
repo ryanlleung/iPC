@@ -23,6 +23,9 @@
 #define LIB_IDN            "MercShore,iPC"
 #define LIB_FW_VERSION     IPC_FW_VERSION
 
+// hours: the run time in the serial flash, sectors 0x7EA000 and 0x7EB000.
+#define LIB_HOURS_ADDR     0x7EA000UL
+
 // trend: pressure, target and valve (trendlog.h); the target is not averaged.
 #define TREND_CH           3
 #define TREND_LAST         (1u << 1)

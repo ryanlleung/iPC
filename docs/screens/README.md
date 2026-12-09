@@ -61,7 +61,7 @@ Click a picture to open it at full size.
 | --- | --- | --- |
 | **Pressure sensor**<br>`pressure-sensor.png` | [<img src="pressure-sensor.png" width="240" alt="Pressure sensor">](pressure-sensor.png) | The reading, the signal and the two calibration points |
 | **Capture question**<br>`capture-question.png` | [<img src="capture-question.png" width="240" alt="Capture question">](capture-question.png) | Asked before a calibration point is captured |
-| **System**<br>`system.png` | [<img src="system.png" width="240" alt="System">](system.png) | IP address, MAC address, clock, Network control, firmware, Factory reset and Power |
+| **System**<br>`system.png` | [<img src="system.png" width="240" alt="System">](system.png) | IP address, MAC address, clock, Network control, firmware, run time, Factory reset and Power |
 | **IP address and mask**<br>`ip-address.png` | [<img src="ip-address.png" width="240" alt="IP address and mask">](ip-address.png) | Address, Mask, Save and Default |
 | **Diagnostics**<br>`diagnostics.png` | [<img src="diagnostics.png" width="240" alt="Diagnostics">](diagnostics.png) | Raw readings of the sensor, the motor and the board |
 

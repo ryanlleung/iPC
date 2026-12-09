@@ -38,7 +38,7 @@ import threading
 import time
 from datetime import datetime
 
-VERSION = '0.22.0'
+VERSION = '1.0.0'
 
 
 class Board:
@@ -184,6 +184,8 @@ class Board:
                 return f'VALVE MOVING {int(abs(self.goal - self.valve) > 0.005)}'
             if line == 'BAROMETER?':
                 return 'BAROMETER 1013.25 mbar'
+            if line == 'HOURS?':
+                return 'HOURS 336.0 h'
             if line == 'ALARM?':
                 parts = [f'{self.alarm},1,Test fault'] if self.alarm else []
                 if self.warning:

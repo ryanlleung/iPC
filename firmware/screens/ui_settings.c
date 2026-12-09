@@ -17,6 +17,7 @@
 #include "valvepos.h"
 #include "motor_screen.h"
 #include "ui.h"
+#include "hours.h"
 #include "events.h"
 #include "netaddr.h"
 
@@ -702,7 +703,7 @@ static void switch_show(lv_obj_t *sw, bool on)
  * Restart and Shut down are in the Power question (the Power button here,
  * the header's power icon).
  * ------------------------------------------------------------------------ */
-static struct { ecard_t net; lv_obj_t *mac, *fw, *rsw, *rtext, *clock; } nn;
+static struct { ecard_t net; lv_obj_t *mac, *fw, *hrs, *rsw, *rtext, *clock; } nn;
 
 static void nn_go(lv_event_t *e) { ui_open((const ui_screen_t *)lv_event_get_user_data(e)); }
 
@@ -741,7 +742,10 @@ static void nn_build(lv_obj_t *scr)
     ui_label(c, 12, 7, 150, &ui_font_12, UI_MUTED, LV_TEXT_ALIGN_LEFT, "Network control");
     nn.rtext = ui_label(c, 12, 24, 150, &ui_font_16, UI_TEXT, LV_TEXT_ALIGN_LEFT, "");
     nn.rsw = card_switch(c, 44, 24);
-    nn.fw = ui_info(scr, 10, RY[2], 226, RH, "Firmware");
+    // The version (the build date is on the turn-on screen) and the run
+    // time over the controller's life, whole hours (hours.h).
+    nn.fw = ui_info(scr, 10, RY[2], 109, RH, "Firmware");
+    nn.hrs = ui_info(scr, 127, RY[2], 109, RH, "Run time, h");
     ui_btn(scr, 244, RY[2], 109, RH, UI_SECONDARY, "Factory reset", reset_cb, NULL);
     // Dark blue, as Start AUTO, the icon and word centred.
     ui_btn(scr, 361, RY[2], 109, RH, UI_PRIMARY, LV_SYMBOL_POWER "  Power", power_cb, NULL);
@@ -789,7 +793,9 @@ static void nn_refresh(void)
 #else
     ui_set_text(nn.mac, "None (host build)");
 #endif
-    ui_set_text(nn.fw, ui_fw_text());
+    ui_set_text(nn.fw, IPC_FW_VERSION);
+    lv_snprintf(t, sizeof t, "%lu", (unsigned long)(hours_minutes() / 60));
+    ui_set_text(nn.hrs, t);
     switch_show(nn.rsw, cfg_remote());
     ui_set_text(nn.rtext, cfg_remote() ? "On: can set" : "Off: read only");
     // "14/11/26 13:29:34" (DD/MM/YY); the clock is set by TIME SET.

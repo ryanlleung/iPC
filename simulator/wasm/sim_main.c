@@ -412,6 +412,7 @@ EXPORT(sim_run) void sim_run(int ms)
         stepper3_poll();
         valve_task();
         valvepos_task();
+        hours_task(valve_mode() == VALVE_OFF);
         if (lv_tick_elaps(sense_ms) >= 1000) {
             sense_ms += 1000;
             if (lv_tick_elaps(sense_ms) >= 1000)

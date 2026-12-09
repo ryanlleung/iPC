@@ -64,6 +64,8 @@ add_executable(ipc
     lib/net/modbus.c
     lib/store/store.h
     lib/store/store.c
+    lib/hours/hours.h
+    lib/hours/hours.c
     lib/events/events.h
     lib/events/events.c
     lib/trend/trend.h
@@ -146,6 +148,7 @@ target_include_directories(ipc
         lib/board
         lib/net
         lib/store
+        lib/hours
         lib/events
         lib/trend
         lib/uikit

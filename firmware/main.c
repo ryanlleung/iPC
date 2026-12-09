@@ -30,6 +30,7 @@
 #include "limit.h"
 #include "sense.h"
 #include "valvepos.h"
+#include "hours.h"
 #include "trendlog.h"
 #include "baro.h"
 #include "textport.h"
@@ -82,6 +83,8 @@ void application_init()
     // screen (Use X % / Set as % / Home valve), never used by itself; the count kept
     // at Shut down is taken (valvepos.h).
     valvepos_init();
+    // The run time kept over the controller's life (hours.h).
+    hours_init();
 
     // The frame and Home. The Motor screen is built the first time
     // Menu > Motor opens it, which keeps its LVGL heap free until then.
@@ -144,6 +147,7 @@ int main(void)
         stepper3_poll();
         valve_task();
         valvepos_task();
+        hours_task(valve_mode() == VALVE_OFF);
         if (lv_tick_elaps(sense_ms) >= 1000) {
             sense_ms += 1000;
             if (lv_tick_elaps(sense_ms) >= 1000)   // fell behind: no catch-up burst
