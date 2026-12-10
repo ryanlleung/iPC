@@ -49,7 +49,7 @@ The headers and terminals soldered to the boards.
 | 18 | RJ45 panel coupler | HARTING har-port 09 45 452 1560 | 1 | X3, the PoE and network entry |
 | 19 | USB-C panel extension | SparkFun CAB-15455 | 1 | X4, front panel port for flashing |
 | 20 | Right angle USB-C adaptor, plug to socket | Adafruit 4432 | 1 | In the Mikromedia 4 USB-C port. The panel extension plugs into it |
-| 21 | Screen gasket, closed-cell silicone sponge, 1.5 mm | Any | 1 | Between the front panel and the screen glass. Cut to 106.8 x 67.1 mm with a 99.2 x 57.2 mm opening |
+| 21 | Screen gasket, conductive foam strip, 3.5 x 1.5 mm, self-adhesive, 1 m | Würth Elektronik 30303501599 | 1 | Between the front panel and the screen glass. Cut to length and laid around the 99.2 x 57.2 mm screen opening |
 | 22 | Standoff, M3, male to female, 6 mm | Any | 4 | Holds the Mikromedia 4 behind the front panel |
 | 23 | Hex nut, M3 | Any | 4 | On the standoff threads behind the Mikromedia 4 |
 | 24 | Countersunk screw, M3 x 6 | Any | 4 | Front panel into the standoffs |
